@@ -1,0 +1,1 @@
+Modide pärast kasutasime [Modrinth API](https://docs.modrinth.com/api/), kus fetchime /projects_random ja saame modid.
