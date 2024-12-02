@@ -1,5 +1,5 @@
 # Kasutus
-Projekti ilu nimel saame rakendada minecraft'i stiilis tiitleid, et tekitada veebilehele selga ja kauni presentatsiooni.
+Projekti ilu nimel saame rakendada minecraft'i stiilis tiitleid, et tekitada veebilehele selge ja kauni presentatsiooni.
 
 Nende tiitlite tegemine on väga lihtsaks tehtud tänu ühele toredale plug-inile mille leiab järgnevalt lingilt:
 https://ewanhowell.com/plugins/minecraft-title-generator/
